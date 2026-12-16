@@ -8,3 +8,4 @@
 .policy-section ul{list-style:disc;padding-inline-start:22px}
 .policy-section li+li{margin-top:8px}
 .policy-page code{direction:ltr;unicode-bidi:isolate;background:var(--paper-deep);border-radius:6px;padding:1px 6px}
+.policy-callout ol,.policy-callout ul{max-width:780px;margin-top:16px;padding-inline-start:22px}.policy-callout ol{list-style:decimal}.policy-callout ul{list-style:disc}.policy-callout li{color:#3f3f3f;font-size:16px;line-height:1.8}.policy-callout li+li{margin-top:8px}.policy-callout ol+p,.policy-callout ul+p{margin-top:16px}.policy-callout a{text-underline-offset:4px;text-decoration:underline}
